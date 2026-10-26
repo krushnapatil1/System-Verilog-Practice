@@ -95,3 +95,4 @@ Suggestions and constructive feedback are welcome!
 **Author:** Krushna Patil
 
 **Focus:** SystemVerilog | RTL Design | Design Verification | VLSI
+# Krushna-Patil
