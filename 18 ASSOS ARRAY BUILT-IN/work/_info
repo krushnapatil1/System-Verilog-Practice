@@ -1,0 +1,54 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.3 2025.09, Sep 15 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/Krushna Hire/OneDrive/Desktop/SYSTEM VERILOG PRACTICE/18 ASSOS ARRAY BUIT-IN
+T_opt
+!i145 1
+!i144 0
+!s110 1793292421
+VllGbf=CWJMg2<R;ReA3^^1
+04 25 4 work associative_array_example fast 0
+=1-c03532420dd7-6ae37884-22-2594
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U1 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+tCvgOpt 0 defaultOptions 1108163524
+n@_opt
+OL;O;2025.3;82
+vassociative_array_example
+2builtin_funct.sv
+DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+!s110 1793292354
+!i10b 1
+!s100 nKZ>j2RNK6LjYWoz]j:_H2
+IE8jo0P<Rch^:3gNo4<?b]3
+S1
+R1
+w1793292185
+8builtin_funct.sv
+Fbuiltin_funct.sv
+!i122 0
+L0 2 52
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2025.3;82
+r1
+!s85 0
+31
+!s108 1793292354.000000
+!s107 builtin_funct.sv|
+!s90 -sv|builtin_funct.sv|
+!i113 0
+o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+tCvgOpt 0 defaultOptions 1085729624
