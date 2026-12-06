@@ -83,6 +83,7 @@ My goal is to improve my problem-solving skills and prepare for opportunities as
 - Improve coding and debugging skills.
 - Prepare for technical interviews in VLSI Design Verification.
 - Build a consistent record of my learning and progress.
+- Improve the system Verilog Knowledge
 
 ## Progress
 
