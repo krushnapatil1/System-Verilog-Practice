@@ -1,0 +1,173 @@
+m255
+K4
+z2
+Z0 !s12c _opt2
+Z1 !s99 nomlopt
+Z2 !s12c _opt
+R1
+R0
+R1
+R0
+R1
+!s12c _opt1
+R1
+R2
+R1
+!s11f vlog 2025.3 2025.09, Sep 15 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z3 dC:/Users/Krushna Hire/OneDrive/Desktop/Krushna Hire/SYSTEM VERILOG PRACTICE/19 ASSOCIATIVE ARRAY
+T_opt
+!i145 1
+!i144 0
+!s110 1796462879
+VK0M;Fc@N;HE6o^gF43DcE0
+04 14 4 work assos_arr_enum fast 0
+=1-c03532420dd7-6b13d91e-200-619c
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM10U1 
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work
+Z9 tCvgOpt 0 defaultOptions 1108163524
+n@_opt
+Z10 OL;O;2025.3;82
+R3
+T_opt1
+!i145 1
+!i144 0
+!s110 1796451724
+V?I5=64V_KonEC4To0ZTk;3
+04 9 4 work assos_arr fast 0
+=1-c03532420dd7-6b13ad8b-288-651c
+R1
+R4
+R5
+R6
+R7
+o-quiet -auto_acc_if_foreign -work work +acc
+R9
+n@_opt1
+R10
+R3
+T_opt2
+!i145 1
+!i144 0
+!s110 1796463529
+VZ;FlZhE_CVWL462i^bKWf3
+04 13 4 work assos_arr_all fast 0
+=1-c03532420dd7-6b13dba8-114-17c8
+R1
+R4
+R5
+R6
+R7
+R8
+R9
+n@_opt2
+R10
+vassos_arr
+Z11 2assos_array.sv
+Z12 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+!s110 1796451411
+!i10b 1
+!s100 eak;oNaJ[iM9_e;L_?f[K0
+ILz>6bBUE?24H6CmGN:_l22
+S1
+R3
+w1796451355
+Z13 8assos_array.sv
+Z14 Fassos_array.sv
+!i122 0
+L0 2 20
+Z15 VDg1SIo80bB@j0V0VzS_@n1
+Z16 OL;L;2025.3;82
+r1
+!s85 0
+31
+!s108 1796451410.000000
+Z17 !s107 assos_array.sv|
+!s90 -sv|assos_array.sv|
+!i113 0
+o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z18 tCvgOpt 0 defaultOptions 1085729624
+vassos_arr_all
+R11
+R12
+!s110 1796463486
+!i10b 1
+!s100 L@k3KSSNTS>kKbG]VHaOS1
+IEnD_WDYZML4JP[kd@<iL02
+S1
+R3
+w1796463472
+R13
+R14
+!i122 5
+L0 101 22
+R15
+R16
+r1
+!s85 0
+31
+!s108 1796463486.000000
+R17
+Z19 !s90 assos_array.sv|
+!i113 0
+Z20 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R18
+vassos_arr_bit
+R11
+R12
+!s110 1796462061
+!i10b 1
+!s100 nbQY[go1^aQ<A3n>ORfJE2
+IELcl`n^LVVZd9PaW50W3N1
+S1
+R3
+w1796462053
+R13
+R14
+!i122 2
+L0 47 19
+R15
+R16
+r1
+!s85 0
+31
+!s108 1796462061.000000
+R17
+R19
+!i113 0
+R20
+R18
+vassos_arr_enum
+R11
+R12
+!s110 1796462820
+!i10b 1
+!s100 X^^QZCjGAe0Fb:l>VAlnb2
+I<3CGPmNzKYLZDK8F]2jm^2
+S1
+R3
+w1796462802
+R13
+R14
+!i122 4
+L0 69 30
+R15
+R16
+r1
+!s85 0
+31
+!s108 1796462820.000000
+R17
+R19
+!i113 0
+R20
+R18

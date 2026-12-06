@@ -10,10 +10,10 @@
 //         dyn = '{12, 15, 48, 99,  10};
 //         $display("The value of dyn is %p", dyn);
 
-//         dyn = new [8] (dyn);
-//         $display("The value of dyn is %p", dyn);
+//         dyn = new [8] (dyn);             //It means in new size of dynamic array, the old values are also present and in the remaining positions the defaault value of int is stores that is 0. 
+//         $display("The value of dyn is %p", dyn);         
 
-//         dyn = new [8];
+//         dyn = new [8];           //Here all new 8 positions stores default values of int i.e. 0
 //         $display("The value of dyn is %p", dyn);
 
 //     end
